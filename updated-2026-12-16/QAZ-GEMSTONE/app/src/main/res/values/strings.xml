@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">QAZ GEMSTONE</string>
+    <string name="terminal_default_hint">qaz-help | vim | python | qaz-pkg</string>
+</resources>

@@ -1,0 +1,5075 @@
+{
+  "pack": "QAZ GEMSTONE Icon Atlas Pack",
+  "pack_version": "1.0 draft",
+  "canvas_resolution": "3840x1600",
+  "aspect_ratio": "2.4:1 ultra-wide",
+  "image_count": 7,
+  "important_quality_note": "The atlas canvases are 3840x1600. Some extracted reference artwork originates from smaller images and is upscaled; this does not make each source icon native 4K. Treat the atlases as crop/reference sheets and regenerate any production icon at 512x512 or 1024x1024 from original vector/high-resolution art when needed.",
+  "crop_policy": "The thin red circle is a maximum bubble/crop guide. Include the complete circle with a small safety margin; exclude the independently typeset name label below it.",
+  "atlases": [
+    {
+      "file": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45.png",
+      "title": "QAZ GEMSTONE \u2022 CORE + LEGACY APP ATLAS",
+      "width": 3840,
+      "height": 1600,
+      "aspect_ratio": "2.4:1 ultra-wide",
+      "icon_count": 45,
+      "grid": {
+        "columns": 9,
+        "rows": 5
+      },
+      "entries": [
+        {
+          "index": 1,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_01",
+          "name": "ai_lab",
+          "row": 1,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            132,
+            426,
+            411
+          ],
+          "icon_center_px": [
+            213,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            110,
+            149,
+            316,
+            355
+          ],
+          "label": "ai_lab",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 2,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_02",
+          "name": "app_library",
+          "row": 1,
+          "column": 2,
+          "cell_rect_px": [
+            426,
+            132,
+            853,
+            411
+          ],
+          "icon_center_px": [
+            640,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            537,
+            149,
+            743,
+            355
+          ],
+          "label": "app_library",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 3,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_03",
+          "name": "browser",
+          "row": 1,
+          "column": 3,
+          "cell_rect_px": [
+            853,
+            132,
+            1280,
+            411
+          ],
+          "icon_center_px": [
+            1066,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            963,
+            149,
+            1169,
+            355
+          ],
+          "label": "browser",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 4,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_04",
+          "name": "developer",
+          "row": 1,
+          "column": 4,
+          "cell_rect_px": [
+            1280,
+            132,
+            1706,
+            411
+          ],
+          "icon_center_px": [
+            1493,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1390,
+            149,
+            1596,
+            355
+          ],
+          "label": "developer",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 5,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_05",
+          "name": "devices",
+          "row": 1,
+          "column": 5,
+          "cell_rect_px": [
+            1706,
+            132,
+            2133,
+            411
+          ],
+          "icon_center_px": [
+            1920,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            149,
+            2023,
+            355
+          ],
+          "label": "devices",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 6,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_06",
+          "name": "diagnostics",
+          "row": 1,
+          "column": 6,
+          "cell_rect_px": [
+            2133,
+            132,
+            2560,
+            411
+          ],
+          "icon_center_px": [
+            2346,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2243,
+            149,
+            2449,
+            355
+          ],
+          "label": "diagnostics",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 7,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_07",
+          "name": "files",
+          "row": 1,
+          "column": 7,
+          "cell_rect_px": [
+            2560,
+            132,
+            2986,
+            411
+          ],
+          "icon_center_px": [
+            2773,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2670,
+            149,
+            2876,
+            355
+          ],
+          "label": "files",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 8,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_08",
+          "name": "games",
+          "row": 1,
+          "column": 8,
+          "cell_rect_px": [
+            2986,
+            132,
+            3413,
+            411
+          ],
+          "icon_center_px": [
+            3200,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3097,
+            149,
+            3303,
+            355
+          ],
+          "label": "games",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 9,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_09",
+          "name": "help",
+          "row": 1,
+          "column": 9,
+          "cell_rect_px": [
+            3413,
+            132,
+            3840,
+            411
+          ],
+          "icon_center_px": [
+            3626,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3523,
+            149,
+            3729,
+            355
+          ],
+          "label": "help",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 10,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_10",
+          "name": "home",
+          "row": 2,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            411,
+            426,
+            691
+          ],
+          "icon_center_px": [
+            213,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            110,
+            428,
+            316,
+            634
+          ],
+          "label": "home",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 11,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_11",
+          "name": "learning",
+          "row": 2,
+          "column": 2,
+          "cell_rect_px": [
+            426,
+            411,
+            853,
+            691
+          ],
+          "icon_center_px": [
+            640,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            537,
+            428,
+            743,
+            634
+          ],
+          "label": "learning",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 12,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_12",
+          "name": "media",
+          "row": 2,
+          "column": 3,
+          "cell_rect_px": [
+            853,
+            411,
+            1280,
+            691
+          ],
+          "icon_center_px": [
+            1066,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            963,
+            428,
+            1169,
+            634
+          ],
+          "label": "media",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 13,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_13",
+          "name": "network",
+          "row": 2,
+          "column": 4,
+          "cell_rect_px": [
+            1280,
+            411,
+            1706,
+            691
+          ],
+          "icon_center_px": [
+            1493,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1390,
+            428,
+            1596,
+            634
+          ],
+          "label": "network",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 14,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_14",
+          "name": "power",
+          "row": 2,
+          "column": 5,
+          "cell_rect_px": [
+            1706,
+            411,
+            2133,
+            691
+          ],
+          "icon_center_px": [
+            1920,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            428,
+            2023,
+            634
+          ],
+          "label": "power",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 15,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_15",
+          "name": "rescue",
+          "row": 2,
+          "column": 6,
+          "cell_rect_px": [
+            2133,
+            411,
+            2560,
+            691
+          ],
+          "icon_center_px": [
+            2346,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2243,
+            428,
+            2449,
+            634
+          ],
+          "label": "rescue",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 16,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_16",
+          "name": "settings",
+          "row": 2,
+          "column": 7,
+          "cell_rect_px": [
+            2560,
+            411,
+            2986,
+            691
+          ],
+          "icon_center_px": [
+            2773,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2670,
+            428,
+            2876,
+            634
+          ],
+          "label": "settings",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 17,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_17",
+          "name": "storage",
+          "row": 2,
+          "column": 8,
+          "cell_rect_px": [
+            2986,
+            411,
+            3413,
+            691
+          ],
+          "icon_center_px": [
+            3200,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3097,
+            428,
+            3303,
+            634
+          ],
+          "label": "storage",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 18,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_18",
+          "name": "system",
+          "row": 2,
+          "column": 9,
+          "cell_rect_px": [
+            3413,
+            411,
+            3840,
+            691
+          ],
+          "icon_center_px": [
+            3626,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3523,
+            428,
+            3729,
+            634
+          ],
+          "label": "system",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 19,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_19",
+          "name": "terminal",
+          "row": 3,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            691,
+            426,
+            970
+          ],
+          "icon_center_px": [
+            213,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            110,
+            708,
+            316,
+            914
+          ],
+          "label": "terminal",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 20,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_20",
+          "name": "updates",
+          "row": 3,
+          "column": 2,
+          "cell_rect_px": [
+            426,
+            691,
+            853,
+            970
+          ],
+          "icon_center_px": [
+            640,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            537,
+            708,
+            743,
+            914
+          ],
+          "label": "updates",
+          "group": "Existing QAZ inventory"
+        },
+        {
+          "index": 21,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_21",
+          "name": "Home",
+          "row": 3,
+          "column": 3,
+          "cell_rect_px": [
+            853,
+            691,
+            1280,
+            970
+          ],
+          "icon_center_px": [
+            1066,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            963,
+            708,
+            1169,
+            914
+          ],
+          "label": "Home",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 22,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_22",
+          "name": "Files",
+          "row": 3,
+          "column": 4,
+          "cell_rect_px": [
+            1280,
+            691,
+            1706,
+            970
+          ],
+          "icon_center_px": [
+            1493,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1390,
+            708,
+            1596,
+            914
+          ],
+          "label": "Files",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 23,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_23",
+          "name": "Terminal",
+          "row": 3,
+          "column": 5,
+          "cell_rect_px": [
+            1706,
+            691,
+            2133,
+            970
+          ],
+          "icon_center_px": [
+            1920,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            708,
+            2023,
+            914
+          ],
+          "label": "Terminal",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 24,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_24",
+          "name": "Settings",
+          "row": 3,
+          "column": 6,
+          "cell_rect_px": [
+            2133,
+            691,
+            2560,
+            970
+          ],
+          "icon_center_px": [
+            2346,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2243,
+            708,
+            2449,
+            914
+          ],
+          "label": "Settings",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 25,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_25",
+          "name": "Browser",
+          "row": 3,
+          "column": 7,
+          "cell_rect_px": [
+            2560,
+            691,
+            2986,
+            970
+          ],
+          "icon_center_px": [
+            2773,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2670,
+            708,
+            2876,
+            914
+          ],
+          "label": "Browser",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 26,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_26",
+          "name": "App Library",
+          "row": 3,
+          "column": 8,
+          "cell_rect_px": [
+            2986,
+            691,
+            3413,
+            970
+          ],
+          "icon_center_px": [
+            3200,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3097,
+            708,
+            3303,
+            914
+          ],
+          "label": "App Library",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 27,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_27",
+          "name": "Store",
+          "row": 3,
+          "column": 9,
+          "cell_rect_px": [
+            3413,
+            691,
+            3840,
+            970
+          ],
+          "icon_center_px": [
+            3626,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3523,
+            708,
+            3729,
+            914
+          ],
+          "label": "Store",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 28,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_28",
+          "name": "Media Player",
+          "row": 4,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            970,
+            426,
+            1250
+          ],
+          "icon_center_px": [
+            213,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            110,
+            988,
+            316,
+            1194
+          ],
+          "label": "Media Player",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 29,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_29",
+          "name": "Music",
+          "row": 4,
+          "column": 2,
+          "cell_rect_px": [
+            426,
+            970,
+            853,
+            1250
+          ],
+          "icon_center_px": [
+            640,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            537,
+            988,
+            743,
+            1194
+          ],
+          "label": "Music",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 30,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_30",
+          "name": "Video",
+          "row": 4,
+          "column": 3,
+          "cell_rect_px": [
+            853,
+            970,
+            1280,
+            1250
+          ],
+          "icon_center_px": [
+            1066,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            963,
+            988,
+            1169,
+            1194
+          ],
+          "label": "Video",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 31,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_31",
+          "name": "Photos",
+          "row": 4,
+          "column": 4,
+          "cell_rect_px": [
+            1280,
+            970,
+            1706,
+            1250
+          ],
+          "icon_center_px": [
+            1493,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1390,
+            988,
+            1596,
+            1194
+          ],
+          "label": "Photos",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 32,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_32",
+          "name": "Games",
+          "row": 4,
+          "column": 5,
+          "cell_rect_px": [
+            1706,
+            970,
+            2133,
+            1250
+          ],
+          "icon_center_px": [
+            1920,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            988,
+            2023,
+            1194
+          ],
+          "label": "Games",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 33,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_33",
+          "name": "Documents",
+          "row": 4,
+          "column": 6,
+          "cell_rect_px": [
+            2133,
+            970,
+            2560,
+            1250
+          ],
+          "icon_center_px": [
+            2346,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2243,
+            988,
+            2449,
+            1194
+          ],
+          "label": "Documents",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 34,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_34",
+          "name": "Learning",
+          "row": 4,
+          "column": 7,
+          "cell_rect_px": [
+            2560,
+            970,
+            2986,
+            1250
+          ],
+          "icon_center_px": [
+            2773,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2670,
+            988,
+            2876,
+            1194
+          ],
+          "label": "Learning",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 35,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_35",
+          "name": "Developer Tools",
+          "row": 4,
+          "column": 8,
+          "cell_rect_px": [
+            2986,
+            970,
+            3413,
+            1250
+          ],
+          "icon_center_px": [
+            3200,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3097,
+            988,
+            3303,
+            1194
+          ],
+          "label": "Developer Tools",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 36,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_36",
+          "name": "Python",
+          "row": 4,
+          "column": 9,
+          "cell_rect_px": [
+            3413,
+            970,
+            3840,
+            1250
+          ],
+          "icon_center_px": [
+            3626,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3523,
+            988,
+            3729,
+            1194
+          ],
+          "label": "Python",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 37,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_37",
+          "name": "C++ Workspace",
+          "row": 5,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            1250,
+            426,
+            1530
+          ],
+          "icon_center_px": [
+            213,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            110,
+            1267,
+            316,
+            1473
+          ],
+          "label": "C++ Workspace",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 38,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_38",
+          "name": "Kotlin Workspace",
+          "row": 5,
+          "column": 2,
+          "cell_rect_px": [
+            426,
+            1250,
+            853,
+            1530
+          ],
+          "icon_center_px": [
+            640,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            537,
+            1267,
+            743,
+            1473
+          ],
+          "label": "Kotlin Workspace",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 39,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_39",
+          "name": "AI Lab",
+          "row": 5,
+          "column": 3,
+          "cell_rect_px": [
+            853,
+            1250,
+            1280,
+            1530
+          ],
+          "icon_center_px": [
+            1066,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            963,
+            1267,
+            1169,
+            1473
+          ],
+          "label": "AI Lab",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 40,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_40",
+          "name": "Model Foundry",
+          "row": 5,
+          "column": 4,
+          "cell_rect_px": [
+            1280,
+            1250,
+            1706,
+            1530
+          ],
+          "icon_center_px": [
+            1493,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1390,
+            1267,
+            1596,
+            1473
+          ],
+          "label": "Model Foundry",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 41,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_41",
+          "name": "System HUD",
+          "row": 5,
+          "column": 5,
+          "cell_rect_px": [
+            1706,
+            1250,
+            2133,
+            1530
+          ],
+          "icon_center_px": [
+            1920,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            1267,
+            2023,
+            1473
+          ],
+          "label": "System HUD",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 42,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_42",
+          "name": "Performance",
+          "row": 5,
+          "column": 6,
+          "cell_rect_px": [
+            2133,
+            1250,
+            2560,
+            1530
+          ],
+          "icon_center_px": [
+            2346,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2243,
+            1267,
+            2449,
+            1473
+          ],
+          "label": "Performance",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 43,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_43",
+          "name": "Network",
+          "row": 5,
+          "column": 7,
+          "cell_rect_px": [
+            2560,
+            1250,
+            2986,
+            1530
+          ],
+          "icon_center_px": [
+            2773,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2670,
+            1267,
+            2876,
+            1473
+          ],
+          "label": "Network",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 44,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_44",
+          "name": "Security",
+          "row": 5,
+          "column": 8,
+          "cell_rect_px": [
+            2986,
+            1250,
+            3413,
+            1530
+          ],
+          "icon_center_px": [
+            3200,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3097,
+            1267,
+            3303,
+            1473
+          ],
+          "label": "Security",
+          "group": "Expanded cross-platform app roles"
+        },
+        {
+          "index": 45,
+          "asset_id": "01_QAZ_CORE_LEGACY_AND_CROSS_PLATFORM_45_45",
+          "name": "Backup & Restore",
+          "row": 5,
+          "column": 9,
+          "cell_rect_px": [
+            3413,
+            1250,
+            3840,
+            1530
+          ],
+          "icon_center_px": [
+            3626,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3523,
+            1267,
+            3729,
+            1473
+          ],
+          "label": "Backup & Restore",
+          "group": "Expanded cross-platform app roles"
+        }
+      ],
+      "sha256": "80708c79ed398b9cfc5c1b43ee50e6b0831fc73af29c3f8f142f3dc781b573a2"
+    },
+    {
+      "file": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25.png",
+      "title": "QAZ GEMSTONE \u2022 CLASSIC / RETRO / GEARPUNK",
+      "width": 3840,
+      "height": 1600,
+      "aspect_ratio": "2.4:1 ultra-wide",
+      "icon_count": 25,
+      "grid": {
+        "columns": 5,
+        "rows": 5
+      },
+      "entries": [
+        {
+          "index": 1,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_01",
+          "name": "Home",
+          "row": 1,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            132,
+            768,
+            411
+          ],
+          "icon_center_px": [
+            384,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            281,
+            149,
+            487,
+            355
+          ],
+          "label": "Home",
+          "group": "Classic core app medallions"
+        },
+        {
+          "index": 2,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_02",
+          "name": "Files",
+          "row": 1,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            132,
+            1536,
+            411
+          ],
+          "icon_center_px": [
+            1152,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1049,
+            149,
+            1255,
+            355
+          ],
+          "label": "Files",
+          "group": "Classic core app medallions"
+        },
+        {
+          "index": 3,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_03",
+          "name": "Terminal",
+          "row": 1,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            132,
+            2304,
+            411
+          ],
+          "icon_center_px": [
+            1920,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            149,
+            2023,
+            355
+          ],
+          "label": "Terminal",
+          "group": "Classic core app medallions"
+        },
+        {
+          "index": 4,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_04",
+          "name": "Browser",
+          "row": 1,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            132,
+            3072,
+            411
+          ],
+          "icon_center_px": [
+            2688,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2585,
+            149,
+            2791,
+            355
+          ],
+          "label": "Browser",
+          "group": "Classic core app medallions"
+        },
+        {
+          "index": 5,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_05",
+          "name": "Settings",
+          "row": 1,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            132,
+            3840,
+            411
+          ],
+          "icon_center_px": [
+            3456,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3353,
+            149,
+            3559,
+            355
+          ],
+          "label": "Settings",
+          "group": "Classic core app medallions"
+        },
+        {
+          "index": 6,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_06",
+          "name": "Store",
+          "row": 2,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            411,
+            768,
+            691
+          ],
+          "icon_center_px": [
+            384,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            281,
+            428,
+            487,
+            634
+          ],
+          "label": "Store",
+          "group": "Classic core app medallions"
+        },
+        {
+          "index": 7,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_07",
+          "name": "Media",
+          "row": 2,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            411,
+            1536,
+            691
+          ],
+          "icon_center_px": [
+            1152,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1049,
+            428,
+            1255,
+            634
+          ],
+          "label": "Media",
+          "group": "Classic core app medallions"
+        },
+        {
+          "index": 8,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_08",
+          "name": "Games",
+          "row": 2,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            411,
+            2304,
+            691
+          ],
+          "icon_center_px": [
+            1920,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            428,
+            2023,
+            634
+          ],
+          "label": "Games",
+          "group": "Classic core app medallions"
+        },
+        {
+          "index": 9,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_09",
+          "name": "Help",
+          "row": 2,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            411,
+            3072,
+            691
+          ],
+          "icon_center_px": [
+            2688,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2585,
+            428,
+            2791,
+            634
+          ],
+          "label": "Help",
+          "group": "Classic core app medallions"
+        },
+        {
+          "index": 10,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_10",
+          "name": "Power",
+          "row": 2,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            411,
+            3840,
+            691
+          ],
+          "icon_center_px": [
+            3456,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3353,
+            428,
+            3559,
+            634
+          ],
+          "label": "Power",
+          "group": "Classic core app medallions"
+        },
+        {
+          "index": 11,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_11",
+          "name": "Mail",
+          "row": 3,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            691,
+            768,
+            970
+          ],
+          "icon_center_px": [
+            384,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            281,
+            708,
+            487,
+            914
+          ],
+          "label": "Mail",
+          "group": "Classic core app medallions"
+        },
+        {
+          "index": 12,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_12",
+          "name": "Music",
+          "row": 3,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            691,
+            1536,
+            970
+          ],
+          "icon_center_px": [
+            1152,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1049,
+            708,
+            1255,
+            914
+          ],
+          "label": "Music",
+          "group": "Classic core app medallions"
+        },
+        {
+          "index": 13,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_13",
+          "name": "Photos",
+          "row": 3,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            691,
+            2304,
+            970
+          ],
+          "icon_center_px": [
+            1920,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            708,
+            2023,
+            914
+          ],
+          "label": "Photos",
+          "group": "Classic core app medallions"
+        },
+        {
+          "index": 14,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_14",
+          "name": "Video",
+          "row": 3,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            691,
+            3072,
+            970
+          ],
+          "icon_center_px": [
+            2688,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2585,
+            708,
+            2791,
+            914
+          ],
+          "label": "Video",
+          "group": "Classic core app medallions"
+        },
+        {
+          "index": 15,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_15",
+          "name": "Camera",
+          "row": 3,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            691,
+            3840,
+            970
+          ],
+          "icon_center_px": [
+            3456,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3353,
+            708,
+            3559,
+            914
+          ],
+          "label": "Camera",
+          "group": "Classic core app medallions"
+        },
+        {
+          "index": 16,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_16",
+          "name": "Neon Dream",
+          "row": 4,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            970,
+            768,
+            1250
+          ],
+          "icon_center_px": [
+            384,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            281,
+            988,
+            487,
+            1194
+          ],
+          "label": "Neon Dream",
+          "group": "Classic/retro theme emblems"
+        },
+        {
+          "index": 17,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_17",
+          "name": "Cyberpunk City",
+          "row": 4,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            970,
+            1536,
+            1250
+          ],
+          "icon_center_px": [
+            1152,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1049,
+            988,
+            1255,
+            1194
+          ],
+          "label": "Cyberpunk City",
+          "group": "Classic/retro theme emblems"
+        },
+        {
+          "index": 18,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_18",
+          "name": "Fantasy Realm",
+          "row": 4,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            970,
+            2304,
+            1250
+          ],
+          "icon_center_px": [
+            1920,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            988,
+            2023,
+            1194
+          ],
+          "label": "Fantasy Realm",
+          "group": "Classic/retro theme emblems"
+        },
+        {
+          "index": 19,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_19",
+          "name": "Retro Sunset",
+          "row": 4,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            970,
+            3072,
+            1250
+          ],
+          "icon_center_px": [
+            2688,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2585,
+            988,
+            2791,
+            1194
+          ],
+          "label": "Retro Sunset",
+          "group": "Classic/retro theme emblems"
+        },
+        {
+          "index": 20,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_20",
+          "name": "Deep Space",
+          "row": 4,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            970,
+            3840,
+            1250
+          ],
+          "icon_center_px": [
+            3456,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3353,
+            988,
+            3559,
+            1194
+          ],
+          "label": "Deep Space",
+          "group": "Classic/retro theme emblems"
+        },
+        {
+          "index": 21,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_21",
+          "name": "Aurora",
+          "row": 5,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            1250,
+            768,
+            1530
+          ],
+          "icon_center_px": [
+            384,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            281,
+            1267,
+            487,
+            1473
+          ],
+          "label": "Aurora",
+          "group": "Classic/retro theme emblems"
+        },
+        {
+          "index": 22,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_22",
+          "name": "Galaxy",
+          "row": 5,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            1250,
+            1536,
+            1530
+          ],
+          "icon_center_px": [
+            1152,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1049,
+            1267,
+            1255,
+            1473
+          ],
+          "label": "Galaxy",
+          "group": "Classic/retro theme emblems"
+        },
+        {
+          "index": 23,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_23",
+          "name": "Matrix",
+          "row": 5,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            1250,
+            2304,
+            1530
+          ],
+          "icon_center_px": [
+            1920,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            1267,
+            2023,
+            1473
+          ],
+          "label": "Matrix",
+          "group": "Classic/retro theme emblems"
+        },
+        {
+          "index": 24,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_24",
+          "name": "Gearpunk",
+          "row": 5,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            1250,
+            3072,
+            1530
+          ],
+          "icon_center_px": [
+            2688,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2585,
+            1267,
+            2791,
+            1473
+          ],
+          "label": "Gearpunk",
+          "group": "Classic/retro theme emblems"
+        },
+        {
+          "index": 25,
+          "asset_id": "02_QAZ_CLASSIC_RETRO_FANTASY_GEARPUNK_25_25",
+          "name": "Nature",
+          "row": 5,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            1250,
+            3840,
+            1530
+          ],
+          "icon_center_px": [
+            3456,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3353,
+            1267,
+            3559,
+            1473
+          ],
+          "label": "Nature",
+          "group": "Classic/retro theme emblems"
+        }
+      ],
+      "sha256": "54280741d60a60e167006b670138a3c7510cebfe254dac43ece457326f12e701"
+    },
+    {
+      "file": "03_QAZ_MODERN_NEON_GLASS_30.png",
+      "title": "QAZ GEMSTONE \u2022 MODERN NEON GLASS",
+      "width": 3840,
+      "height": 1600,
+      "aspect_ratio": "2.4:1 ultra-wide",
+      "icon_count": 30,
+      "grid": {
+        "columns": 6,
+        "rows": 5
+      },
+      "entries": [
+        {
+          "index": 1,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_01",
+          "name": "QAZ Hub",
+          "row": 1,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            132,
+            640,
+            411
+          ],
+          "icon_center_px": [
+            320,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            217,
+            149,
+            423,
+            355
+          ],
+          "label": "QAZ Hub",
+          "group": "Modern glass app symbols"
+        },
+        {
+          "index": 2,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_02",
+          "name": "Rescue",
+          "row": 1,
+          "column": 2,
+          "cell_rect_px": [
+            640,
+            132,
+            1280,
+            411
+          ],
+          "icon_center_px": [
+            960,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            857,
+            149,
+            1063,
+            355
+          ],
+          "label": "Rescue",
+          "group": "Modern glass app symbols"
+        },
+        {
+          "index": 3,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_03",
+          "name": "Apps",
+          "row": 1,
+          "column": 3,
+          "cell_rect_px": [
+            1280,
+            132,
+            1920,
+            411
+          ],
+          "icon_center_px": [
+            1600,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1497,
+            149,
+            1703,
+            355
+          ],
+          "label": "Apps",
+          "group": "Modern glass app symbols"
+        },
+        {
+          "index": 4,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_04",
+          "name": "Developer",
+          "row": 1,
+          "column": 4,
+          "cell_rect_px": [
+            1920,
+            132,
+            2560,
+            411
+          ],
+          "icon_center_px": [
+            2240,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2137,
+            149,
+            2343,
+            355
+          ],
+          "label": "Developer",
+          "group": "Modern glass app symbols"
+        },
+        {
+          "index": 5,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_05",
+          "name": "AI Lab",
+          "row": 1,
+          "column": 5,
+          "cell_rect_px": [
+            2560,
+            132,
+            3200,
+            411
+          ],
+          "icon_center_px": [
+            2880,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2777,
+            149,
+            2983,
+            355
+          ],
+          "label": "AI Lab",
+          "group": "Modern glass app symbols"
+        },
+        {
+          "index": 6,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_06",
+          "name": "Maps",
+          "row": 1,
+          "column": 6,
+          "cell_rect_px": [
+            3200,
+            132,
+            3840,
+            411
+          ],
+          "icon_center_px": [
+            3520,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3417,
+            149,
+            3623,
+            355
+          ],
+          "label": "Maps",
+          "group": "Modern glass app symbols"
+        },
+        {
+          "index": 7,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_07",
+          "name": "Notes",
+          "row": 2,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            411,
+            640,
+            691
+          ],
+          "icon_center_px": [
+            320,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            217,
+            428,
+            423,
+            634
+          ],
+          "label": "Notes",
+          "group": "Modern glass app symbols"
+        },
+        {
+          "index": 8,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_08",
+          "name": "Calendar",
+          "row": 2,
+          "column": 2,
+          "cell_rect_px": [
+            640,
+            411,
+            1280,
+            691
+          ],
+          "icon_center_px": [
+            960,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            857,
+            428,
+            1063,
+            634
+          ],
+          "label": "Calendar",
+          "group": "Modern glass app symbols"
+        },
+        {
+          "index": 9,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_09",
+          "name": "Contacts",
+          "row": 2,
+          "column": 3,
+          "cell_rect_px": [
+            1280,
+            411,
+            1920,
+            691
+          ],
+          "icon_center_px": [
+            1600,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1497,
+            428,
+            1703,
+            634
+          ],
+          "label": "Contacts",
+          "group": "Modern glass app symbols"
+        },
+        {
+          "index": 10,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_10",
+          "name": "Clock",
+          "row": 2,
+          "column": 4,
+          "cell_rect_px": [
+            1920,
+            411,
+            2560,
+            691
+          ],
+          "icon_center_px": [
+            2240,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2137,
+            428,
+            2343,
+            634
+          ],
+          "label": "Clock",
+          "group": "Modern glass app symbols"
+        },
+        {
+          "index": 11,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_11",
+          "name": "Weather",
+          "row": 2,
+          "column": 5,
+          "cell_rect_px": [
+            2560,
+            411,
+            3200,
+            691
+          ],
+          "icon_center_px": [
+            2880,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2777,
+            428,
+            2983,
+            634
+          ],
+          "label": "Weather",
+          "group": "Modern glass app symbols"
+        },
+        {
+          "index": 12,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_12",
+          "name": "Calculator",
+          "row": 2,
+          "column": 6,
+          "cell_rect_px": [
+            3200,
+            411,
+            3840,
+            691
+          ],
+          "icon_center_px": [
+            3520,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3417,
+            428,
+            3623,
+            634
+          ],
+          "label": "Calculator",
+          "group": "Modern glass app symbols"
+        },
+        {
+          "index": 13,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_13",
+          "name": "Sound",
+          "row": 3,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            691,
+            640,
+            970
+          ],
+          "icon_center_px": [
+            320,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            217,
+            708,
+            423,
+            914
+          ],
+          "label": "Sound",
+          "group": "Modern glass app symbols"
+        },
+        {
+          "index": 14,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_14",
+          "name": "Recorder",
+          "row": 3,
+          "column": 2,
+          "cell_rect_px": [
+            640,
+            691,
+            1280,
+            970
+          ],
+          "icon_center_px": [
+            960,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            857,
+            708,
+            1063,
+            914
+          ],
+          "label": "Recorder",
+          "group": "Modern glass app symbols"
+        },
+        {
+          "index": 15,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_15",
+          "name": "Focus Mode",
+          "row": 3,
+          "column": 3,
+          "cell_rect_px": [
+            1280,
+            691,
+            1920,
+            970
+          ],
+          "icon_center_px": [
+            1600,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1497,
+            708,
+            1703,
+            914
+          ],
+          "label": "Focus Mode",
+          "group": "Modern glass app symbols"
+        },
+        {
+          "index": 16,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_16",
+          "name": "Network",
+          "row": 3,
+          "column": 4,
+          "cell_rect_px": [
+            1920,
+            691,
+            2560,
+            970
+          ],
+          "icon_center_px": [
+            2240,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2137,
+            708,
+            2343,
+            914
+          ],
+          "label": "Network",
+          "group": "Neon outline system symbols"
+        },
+        {
+          "index": 17,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_17",
+          "name": "Bluetooth",
+          "row": 3,
+          "column": 5,
+          "cell_rect_px": [
+            2560,
+            691,
+            3200,
+            970
+          ],
+          "icon_center_px": [
+            2880,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2777,
+            708,
+            2983,
+            914
+          ],
+          "label": "Bluetooth",
+          "group": "Neon outline system symbols"
+        },
+        {
+          "index": 18,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_18",
+          "name": "Wi-Fi",
+          "row": 3,
+          "column": 6,
+          "cell_rect_px": [
+            3200,
+            691,
+            3840,
+            970
+          ],
+          "icon_center_px": [
+            3520,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3417,
+            708,
+            3623,
+            914
+          ],
+          "label": "Wi-Fi",
+          "group": "Neon outline system symbols"
+        },
+        {
+          "index": 19,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_19",
+          "name": "Hotspot",
+          "row": 4,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            970,
+            640,
+            1250
+          ],
+          "icon_center_px": [
+            320,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            217,
+            988,
+            423,
+            1194
+          ],
+          "label": "Hotspot",
+          "group": "Neon outline system symbols"
+        },
+        {
+          "index": 20,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_20",
+          "name": "Airplane Mode",
+          "row": 4,
+          "column": 2,
+          "cell_rect_px": [
+            640,
+            970,
+            1280,
+            1250
+          ],
+          "icon_center_px": [
+            960,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            857,
+            988,
+            1063,
+            1194
+          ],
+          "label": "Airplane Mode",
+          "group": "Neon outline system symbols"
+        },
+        {
+          "index": 21,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_21",
+          "name": "Battery",
+          "row": 4,
+          "column": 3,
+          "cell_rect_px": [
+            1280,
+            970,
+            1920,
+            1250
+          ],
+          "icon_center_px": [
+            1600,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1497,
+            988,
+            1703,
+            1194
+          ],
+          "label": "Battery",
+          "group": "Neon outline system symbols"
+        },
+        {
+          "index": 22,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_22",
+          "name": "Sync",
+          "row": 4,
+          "column": 4,
+          "cell_rect_px": [
+            1920,
+            970,
+            2560,
+            1250
+          ],
+          "icon_center_px": [
+            2240,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2137,
+            988,
+            2343,
+            1194
+          ],
+          "label": "Sync",
+          "group": "Neon outline system symbols"
+        },
+        {
+          "index": 23,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_23",
+          "name": "Lock",
+          "row": 4,
+          "column": 5,
+          "cell_rect_px": [
+            2560,
+            970,
+            3200,
+            1250
+          ],
+          "icon_center_px": [
+            2880,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2777,
+            988,
+            2983,
+            1194
+          ],
+          "label": "Lock",
+          "group": "Neon outline system symbols"
+        },
+        {
+          "index": 24,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_24",
+          "name": "Unlock",
+          "row": 4,
+          "column": 6,
+          "cell_rect_px": [
+            3200,
+            970,
+            3840,
+            1250
+          ],
+          "icon_center_px": [
+            3520,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3417,
+            988,
+            3623,
+            1194
+          ],
+          "label": "Unlock",
+          "group": "Neon outline system symbols"
+        },
+        {
+          "index": 25,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_25",
+          "name": "Shield",
+          "row": 5,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            1250,
+            640,
+            1530
+          ],
+          "icon_center_px": [
+            320,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            217,
+            1267,
+            423,
+            1473
+          ],
+          "label": "Shield",
+          "group": "Neon outline system symbols"
+        },
+        {
+          "index": 26,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_26",
+          "name": "Search",
+          "row": 5,
+          "column": 2,
+          "cell_rect_px": [
+            640,
+            1250,
+            1280,
+            1530
+          ],
+          "icon_center_px": [
+            960,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            857,
+            1267,
+            1063,
+            1473
+          ],
+          "label": "Search",
+          "group": "Neon outline system symbols"
+        },
+        {
+          "index": 27,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_27",
+          "name": "Share",
+          "row": 5,
+          "column": 3,
+          "cell_rect_px": [
+            1280,
+            1250,
+            1920,
+            1530
+          ],
+          "icon_center_px": [
+            1600,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1497,
+            1267,
+            1703,
+            1473
+          ],
+          "label": "Share",
+          "group": "Neon outline system symbols"
+        },
+        {
+          "index": 28,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_28",
+          "name": "Download",
+          "row": 5,
+          "column": 4,
+          "cell_rect_px": [
+            1920,
+            1250,
+            2560,
+            1530
+          ],
+          "icon_center_px": [
+            2240,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2137,
+            1267,
+            2343,
+            1473
+          ],
+          "label": "Download",
+          "group": "Neon outline system symbols"
+        },
+        {
+          "index": 29,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_29",
+          "name": "Upload",
+          "row": 5,
+          "column": 5,
+          "cell_rect_px": [
+            2560,
+            1250,
+            3200,
+            1530
+          ],
+          "icon_center_px": [
+            2880,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2777,
+            1267,
+            2983,
+            1473
+          ],
+          "label": "Upload",
+          "group": "Neon outline system symbols"
+        },
+        {
+          "index": 30,
+          "asset_id": "03_QAZ_MODERN_NEON_GLASS_30_30",
+          "name": "Trash",
+          "row": 5,
+          "column": 6,
+          "cell_rect_px": [
+            3200,
+            1250,
+            3840,
+            1530
+          ],
+          "icon_center_px": [
+            3520,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3417,
+            1267,
+            3623,
+            1473
+          ],
+          "label": "Trash",
+          "group": "Neon outline system symbols"
+        }
+      ],
+      "sha256": "6c74c41d6c514f047dea68d5c9dd51003aec35759a890ec20855f387f9da0e2b"
+    },
+    {
+      "file": "04_QAZ_MASCOT_EXPRESSIONS_25.png",
+      "title": "QAZ COMPANION \u2022 EXPRESSION / MOOD ATLAS",
+      "width": 3840,
+      "height": 1600,
+      "aspect_ratio": "2.4:1 ultra-wide",
+      "icon_count": 25,
+      "grid": {
+        "columns": 5,
+        "rows": 5
+      },
+      "entries": [
+        {
+          "index": 1,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_01",
+          "name": "Normal",
+          "row": 1,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            132,
+            768,
+            411
+          ],
+          "icon_center_px": [
+            384,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            281,
+            149,
+            487,
+            355
+          ],
+          "label": "Normal",
+          "group": "Primary QAZ expressions"
+        },
+        {
+          "index": 2,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_02",
+          "name": "Happy",
+          "row": 1,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            132,
+            1536,
+            411
+          ],
+          "icon_center_px": [
+            1152,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1049,
+            149,
+            1255,
+            355
+          ],
+          "label": "Happy",
+          "group": "Primary QAZ expressions"
+        },
+        {
+          "index": 3,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_03",
+          "name": "Wink",
+          "row": 1,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            132,
+            2304,
+            411
+          ],
+          "icon_center_px": [
+            1920,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            149,
+            2023,
+            355
+          ],
+          "label": "Wink",
+          "group": "Primary QAZ expressions"
+        },
+        {
+          "index": 4,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_04",
+          "name": "Blush",
+          "row": 1,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            132,
+            3072,
+            411
+          ],
+          "icon_center_px": [
+            2688,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2585,
+            149,
+            2791,
+            355
+          ],
+          "label": "Blush",
+          "group": "Primary QAZ expressions"
+        },
+        {
+          "index": 5,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_05",
+          "name": "Angry",
+          "row": 1,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            132,
+            3840,
+            411
+          ],
+          "icon_center_px": [
+            3456,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3353,
+            149,
+            3559,
+            355
+          ],
+          "label": "Angry",
+          "group": "Primary QAZ expressions"
+        },
+        {
+          "index": 6,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_06",
+          "name": "Sad",
+          "row": 2,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            411,
+            768,
+            691
+          ],
+          "icon_center_px": [
+            384,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            281,
+            428,
+            487,
+            634
+          ],
+          "label": "Sad",
+          "group": "Primary QAZ expressions"
+        },
+        {
+          "index": 7,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_07",
+          "name": "Surprised",
+          "row": 2,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            411,
+            1536,
+            691
+          ],
+          "icon_center_px": [
+            1152,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1049,
+            428,
+            1255,
+            634
+          ],
+          "label": "Surprised",
+          "group": "Primary QAZ expressions"
+        },
+        {
+          "index": 8,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_08",
+          "name": "Sleepy",
+          "row": 2,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            411,
+            2304,
+            691
+          ],
+          "icon_center_px": [
+            1920,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            428,
+            2023,
+            634
+          ],
+          "label": "Sleepy",
+          "group": "Primary QAZ expressions"
+        },
+        {
+          "index": 9,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_09",
+          "name": "Crazy",
+          "row": 2,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            411,
+            3072,
+            691
+          ],
+          "icon_center_px": [
+            2688,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2585,
+            428,
+            2791,
+            634
+          ],
+          "label": "Crazy",
+          "group": "Primary QAZ expressions"
+        },
+        {
+          "index": 10,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_10",
+          "name": "Love",
+          "row": 2,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            411,
+            3840,
+            691
+          ],
+          "icon_center_px": [
+            3456,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3353,
+            428,
+            3559,
+            634
+          ],
+          "label": "Love",
+          "group": "Primary QAZ expressions"
+        },
+        {
+          "index": 11,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_11",
+          "name": "Laugh",
+          "row": 3,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            691,
+            768,
+            970
+          ],
+          "icon_center_px": [
+            384,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            281,
+            708,
+            487,
+            914
+          ],
+          "label": "Laugh",
+          "group": "Additional QAZ mood variants"
+        },
+        {
+          "index": 12,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_12",
+          "name": "Bright Smile",
+          "row": 3,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            691,
+            1536,
+            970
+          ],
+          "icon_center_px": [
+            1152,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1049,
+            708,
+            1255,
+            914
+          ],
+          "label": "Bright Smile",
+          "group": "Additional QAZ mood variants"
+        },
+        {
+          "index": 13,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_13",
+          "name": "Playful",
+          "row": 3,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            691,
+            2304,
+            970
+          ],
+          "icon_center_px": [
+            1920,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            708,
+            2023,
+            914
+          ],
+          "label": "Playful",
+          "group": "Additional QAZ mood variants"
+        },
+        {
+          "index": 14,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_14",
+          "name": "Shy",
+          "row": 3,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            691,
+            3072,
+            970
+          ],
+          "icon_center_px": [
+            2688,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2585,
+            708,
+            2791,
+            914
+          ],
+          "label": "Shy",
+          "group": "Additional QAZ mood variants"
+        },
+        {
+          "index": 15,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_15",
+          "name": "Flustered",
+          "row": 3,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            691,
+            3840,
+            970
+          ],
+          "icon_center_px": [
+            3456,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3353,
+            708,
+            3559,
+            914
+          ],
+          "label": "Flustered",
+          "group": "Additional QAZ mood variants"
+        },
+        {
+          "index": 16,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_16",
+          "name": "Curious",
+          "row": 4,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            970,
+            768,
+            1250
+          ],
+          "icon_center_px": [
+            384,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            281,
+            988,
+            487,
+            1194
+          ],
+          "label": "Curious",
+          "group": "Additional QAZ mood variants"
+        },
+        {
+          "index": 17,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_17",
+          "name": "Determined",
+          "row": 4,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            970,
+            1536,
+            1250
+          ],
+          "icon_center_px": [
+            1152,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1049,
+            988,
+            1255,
+            1194
+          ],
+          "label": "Determined",
+          "group": "Additional QAZ mood variants"
+        },
+        {
+          "index": 18,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_18",
+          "name": "Focused",
+          "row": 4,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            970,
+            2304,
+            1250
+          ],
+          "icon_center_px": [
+            1920,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            988,
+            2023,
+            1194
+          ],
+          "label": "Focused",
+          "group": "Additional QAZ mood variants"
+        },
+        {
+          "index": 19,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_19",
+          "name": "Thinking",
+          "row": 4,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            970,
+            3072,
+            1250
+          ],
+          "icon_center_px": [
+            2688,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2585,
+            988,
+            2791,
+            1194
+          ],
+          "label": "Thinking",
+          "group": "Additional QAZ mood variants"
+        },
+        {
+          "index": 20,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_20",
+          "name": "Delighted",
+          "row": 4,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            970,
+            3840,
+            1250
+          ],
+          "icon_center_px": [
+            3456,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3353,
+            988,
+            3559,
+            1194
+          ],
+          "label": "Delighted",
+          "group": "Additional QAZ mood variants"
+        },
+        {
+          "index": 21,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_21",
+          "name": "Pout",
+          "row": 5,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            1250,
+            768,
+            1530
+          ],
+          "icon_center_px": [
+            384,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            281,
+            1267,
+            487,
+            1473
+          ],
+          "label": "Pout",
+          "group": "Additional QAZ mood variants"
+        },
+        {
+          "index": 22,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_22",
+          "name": "Confused",
+          "row": 5,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            1250,
+            1536,
+            1530
+          ],
+          "icon_center_px": [
+            1152,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1049,
+            1267,
+            1255,
+            1473
+          ],
+          "label": "Confused",
+          "group": "Additional QAZ mood variants"
+        },
+        {
+          "index": 23,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_23",
+          "name": "Shocked",
+          "row": 5,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            1250,
+            2304,
+            1530
+          ],
+          "icon_center_px": [
+            1920,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            1267,
+            2023,
+            1473
+          ],
+          "label": "Shocked",
+          "group": "Additional QAZ mood variants"
+        },
+        {
+          "index": 24,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_24",
+          "name": "Drowsy",
+          "row": 5,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            1250,
+            3072,
+            1530
+          ],
+          "icon_center_px": [
+            2688,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2585,
+            1267,
+            2791,
+            1473
+          ],
+          "label": "Drowsy",
+          "group": "Additional QAZ mood variants"
+        },
+        {
+          "index": 25,
+          "asset_id": "04_QAZ_MASCOT_EXPRESSIONS_25_25",
+          "name": "Hyper",
+          "row": 5,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            1250,
+            3840,
+            1530
+          ],
+          "icon_center_px": [
+            3456,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3353,
+            1267,
+            3559,
+            1473
+          ],
+          "label": "Hyper",
+          "group": "Additional QAZ mood variants"
+        }
+      ],
+      "sha256": "19350ee3fa15458d2fbd2e2a8f81c05cbf82d39a2ed4f4d9bcb95e1cc358d393"
+    },
+    {
+      "file": "05_QAZ_MASCOT_STYLE_VARIANTS_25.png",
+      "title": "QAZ COMPANION \u2022 MASCOT STYLE / PIN COLLECTION",
+      "width": 3840,
+      "height": 1600,
+      "aspect_ratio": "2.4:1 ultra-wide",
+      "icon_count": 25,
+      "grid": {
+        "columns": 5,
+        "rows": 5
+      },
+      "entries": [
+        {
+          "index": 1,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_01",
+          "name": "Classic",
+          "row": 1,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            132,
+            768,
+            411
+          ],
+          "icon_center_px": [
+            384,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            281,
+            149,
+            487,
+            355
+          ],
+          "label": "Classic",
+          "group": "Mascot outfit and theme orbs"
+        },
+        {
+          "index": 2,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_02",
+          "name": "Cyberpunk",
+          "row": 1,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            132,
+            1536,
+            411
+          ],
+          "icon_center_px": [
+            1152,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1049,
+            149,
+            1255,
+            355
+          ],
+          "label": "Cyberpunk",
+          "group": "Mascot outfit and theme orbs"
+        },
+        {
+          "index": 3,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_03",
+          "name": "Fantasy",
+          "row": 1,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            132,
+            2304,
+            411
+          ],
+          "icon_center_px": [
+            1920,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            149,
+            2023,
+            355
+          ],
+          "label": "Fantasy",
+          "group": "Mascot outfit and theme orbs"
+        },
+        {
+          "index": 4,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_04",
+          "name": "Gearpunk",
+          "row": 1,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            132,
+            3072,
+            411
+          ],
+          "icon_center_px": [
+            2688,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2585,
+            149,
+            2791,
+            355
+          ],
+          "label": "Gearpunk",
+          "group": "Mascot outfit and theme orbs"
+        },
+        {
+          "index": 5,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_05",
+          "name": "Casual",
+          "row": 1,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            132,
+            3840,
+            411
+          ],
+          "icon_center_px": [
+            3456,
+            252
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3353,
+            149,
+            3559,
+            355
+          ],
+          "label": "Casual",
+          "group": "Mascot outfit and theme orbs"
+        },
+        {
+          "index": 6,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_06",
+          "name": "Chibi",
+          "row": 2,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            411,
+            768,
+            691
+          ],
+          "icon_center_px": [
+            384,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            281,
+            428,
+            487,
+            634
+          ],
+          "label": "Chibi",
+          "group": "Mascot outfit and theme orbs"
+        },
+        {
+          "index": 7,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_07",
+          "name": "Pixel",
+          "row": 2,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            411,
+            1536,
+            691
+          ],
+          "icon_center_px": [
+            1152,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1049,
+            428,
+            1255,
+            634
+          ],
+          "label": "Pixel",
+          "group": "Mascot outfit and theme orbs"
+        },
+        {
+          "index": 8,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_08",
+          "name": "Hologram",
+          "row": 2,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            411,
+            2304,
+            691
+          ],
+          "icon_center_px": [
+            1920,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            428,
+            2023,
+            634
+          ],
+          "label": "Hologram",
+          "group": "Mascot outfit and theme orbs"
+        },
+        {
+          "index": 9,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_09",
+          "name": "Battle",
+          "row": 2,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            411,
+            3072,
+            691
+          ],
+          "icon_center_px": [
+            2688,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2585,
+            428,
+            2791,
+            634
+          ],
+          "label": "Battle",
+          "group": "Mascot outfit and theme orbs"
+        },
+        {
+          "index": 10,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_10",
+          "name": "Gaming",
+          "row": 2,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            411,
+            3840,
+            691
+          ],
+          "icon_center_px": [
+            3456,
+            531
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3353,
+            428,
+            3559,
+            634
+          ],
+          "label": "Gaming",
+          "group": "Mascot outfit and theme orbs"
+        },
+        {
+          "index": 11,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_11",
+          "name": "Classic",
+          "row": 3,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            691,
+            768,
+            970
+          ],
+          "icon_center_px": [
+            384,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            281,
+            708,
+            487,
+            914
+          ],
+          "label": "Classic",
+          "group": "Alternative mascot style choices"
+        },
+        {
+          "index": 12,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_12",
+          "name": "Neon Knight",
+          "row": 3,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            691,
+            1536,
+            970
+          ],
+          "icon_center_px": [
+            1152,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1049,
+            708,
+            1255,
+            914
+          ],
+          "label": "Neon Knight",
+          "group": "Alternative mascot style choices"
+        },
+        {
+          "index": 13,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_13",
+          "name": "Arcane",
+          "row": 3,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            691,
+            2304,
+            970
+          ],
+          "icon_center_px": [
+            1920,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            708,
+            2023,
+            914
+          ],
+          "label": "Arcane",
+          "group": "Alternative mascot style choices"
+        },
+        {
+          "index": 14,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_14",
+          "name": "Gearsmith",
+          "row": 3,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            691,
+            3072,
+            970
+          ],
+          "icon_center_px": [
+            2688,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2585,
+            708,
+            2791,
+            914
+          ],
+          "label": "Gearsmith",
+          "group": "Alternative mascot style choices"
+        },
+        {
+          "index": 15,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_15",
+          "name": "Streetwear",
+          "row": 3,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            691,
+            3840,
+            970
+          ],
+          "icon_center_px": [
+            3456,
+            811
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3353,
+            708,
+            3559,
+            914
+          ],
+          "label": "Streetwear",
+          "group": "Alternative mascot style choices"
+        },
+        {
+          "index": 16,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_16",
+          "name": "Shadow Operative",
+          "row": 4,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            970,
+            768,
+            1250
+          ],
+          "icon_center_px": [
+            384,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            281,
+            988,
+            487,
+            1194
+          ],
+          "label": "Shadow Operative",
+          "group": "Alternative mascot style choices"
+        },
+        {
+          "index": 17,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_17",
+          "name": "Hologram",
+          "row": 4,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            970,
+            1536,
+            1250
+          ],
+          "icon_center_px": [
+            1152,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1049,
+            988,
+            1255,
+            1194
+          ],
+          "label": "Hologram",
+          "group": "Alternative mascot style choices"
+        },
+        {
+          "index": 18,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_18",
+          "name": "Mecha Pilot",
+          "row": 4,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            970,
+            2304,
+            1250
+          ],
+          "icon_center_px": [
+            1920,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            988,
+            2023,
+            1194
+          ],
+          "label": "Mecha Pilot",
+          "group": "Alternative mascot style choices"
+        },
+        {
+          "index": 19,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_19",
+          "name": "Kimono",
+          "row": 4,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            970,
+            3072,
+            1250
+          ],
+          "icon_center_px": [
+            2688,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2585,
+            988,
+            2791,
+            1194
+          ],
+          "label": "Kimono",
+          "group": "Alternative mascot style choices"
+        },
+        {
+          "index": 20,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_20",
+          "name": "Winter Gear",
+          "row": 4,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            970,
+            3840,
+            1250
+          ],
+          "icon_center_px": [
+            3456,
+            1091
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3353,
+            988,
+            3559,
+            1194
+          ],
+          "label": "Winter Gear",
+          "group": "Alternative mascot style choices"
+        },
+        {
+          "index": 21,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_21",
+          "name": "Academy",
+          "row": 5,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            1250,
+            768,
+            1530
+          ],
+          "icon_center_px": [
+            384,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            281,
+            1267,
+            487,
+            1473
+          ],
+          "label": "Academy",
+          "group": "Alternative mascot style choices"
+        },
+        {
+          "index": 22,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_22",
+          "name": "Ranger",
+          "row": 5,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            1250,
+            1536,
+            1530
+          ],
+          "icon_center_px": [
+            1152,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1049,
+            1267,
+            1255,
+            1473
+          ],
+          "label": "Ranger",
+          "group": "Alternative mascot style choices"
+        },
+        {
+          "index": 23,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_23",
+          "name": "Celestial",
+          "row": 5,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            1250,
+            2304,
+            1530
+          ],
+          "icon_center_px": [
+            1920,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            1817,
+            1267,
+            2023,
+            1473
+          ],
+          "label": "Celestial",
+          "group": "Alternative mascot style choices"
+        },
+        {
+          "index": 24,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_24",
+          "name": "Night Demon",
+          "row": 5,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            1250,
+            3072,
+            1530
+          ],
+          "icon_center_px": [
+            2688,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            2585,
+            1267,
+            2791,
+            1473
+          ],
+          "label": "Night Demon",
+          "group": "Alternative mascot style choices"
+        },
+        {
+          "index": 25,
+          "asset_id": "05_QAZ_MASCOT_STYLE_VARIANTS_25_25",
+          "name": "Tron Runner",
+          "row": 5,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            1250,
+            3840,
+            1530
+          ],
+          "icon_center_px": [
+            3456,
+            1370
+          ],
+          "icon_max_diameter_px": 194,
+          "crop_rect_px": [
+            3353,
+            1267,
+            3559,
+            1473
+          ],
+          "label": "Tron Runner",
+          "group": "Alternative mascot style choices"
+        }
+      ],
+      "sha256": "08c02e728c3350187c42e39fbe010a306d5ef13374eb5d706adc2922d56d3488"
+    },
+    {
+      "file": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20.png",
+      "title": "QAZ COMPANION \u2022 BUBBLE SHIP TRANSFORMATIONS",
+      "width": 3840,
+      "height": 1600,
+      "aspect_ratio": "2.4:1 ultra-wide",
+      "icon_count": 20,
+      "grid": {
+        "columns": 5,
+        "rows": 4
+      },
+      "entries": [
+        {
+          "index": 1,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_01",
+          "name": "Ship",
+          "row": 1,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            132,
+            768,
+            481
+          ],
+          "icon_center_px": [
+            384,
+            282
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            258,
+            156,
+            510,
+            408
+          ],
+          "label": "Ship",
+          "group": "Primary bubble ship forms"
+        },
+        {
+          "index": 2,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_02",
+          "name": "Fighter",
+          "row": 1,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            132,
+            1536,
+            481
+          ],
+          "icon_center_px": [
+            1152,
+            282
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            1026,
+            156,
+            1278,
+            408
+          ],
+          "label": "Fighter",
+          "group": "Primary bubble ship forms"
+        },
+        {
+          "index": 3,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_03",
+          "name": "Interceptor",
+          "row": 1,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            132,
+            2304,
+            481
+          ],
+          "icon_center_px": [
+            1920,
+            282
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            1794,
+            156,
+            2046,
+            408
+          ],
+          "label": "Interceptor",
+          "group": "Primary bubble ship forms"
+        },
+        {
+          "index": 4,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_04",
+          "name": "Cruiser",
+          "row": 1,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            132,
+            3072,
+            481
+          ],
+          "icon_center_px": [
+            2688,
+            282
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            2562,
+            156,
+            2814,
+            408
+          ],
+          "label": "Cruiser",
+          "group": "Primary bubble ship forms"
+        },
+        {
+          "index": 5,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_05",
+          "name": "Carrier",
+          "row": 1,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            132,
+            3840,
+            481
+          ],
+          "icon_center_px": [
+            3456,
+            282
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            3330,
+            156,
+            3582,
+            408
+          ],
+          "label": "Carrier",
+          "group": "Primary bubble ship forms"
+        },
+        {
+          "index": 6,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_06",
+          "name": "Stealth",
+          "row": 2,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            481,
+            768,
+            831
+          ],
+          "icon_center_px": [
+            384,
+            631
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            258,
+            505,
+            510,
+            757
+          ],
+          "label": "Stealth",
+          "group": "Primary bubble ship forms"
+        },
+        {
+          "index": 7,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_07",
+          "name": "Warp",
+          "row": 2,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            481,
+            1536,
+            831
+          ],
+          "icon_center_px": [
+            1152,
+            631
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            1026,
+            505,
+            1278,
+            757
+          ],
+          "label": "Warp",
+          "group": "Primary bubble ship forms"
+        },
+        {
+          "index": 8,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_08",
+          "name": "Quantum",
+          "row": 2,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            481,
+            2304,
+            831
+          ],
+          "icon_center_px": [
+            1920,
+            631
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            1794,
+            505,
+            2046,
+            757
+          ],
+          "label": "Quantum",
+          "group": "Primary bubble ship forms"
+        },
+        {
+          "index": 9,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_09",
+          "name": "Nova",
+          "row": 2,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            481,
+            3072,
+            831
+          ],
+          "icon_center_px": [
+            2688,
+            631
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            2562,
+            505,
+            2814,
+            757
+          ],
+          "label": "Nova",
+          "group": "Primary bubble ship forms"
+        },
+        {
+          "index": 10,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_10",
+          "name": "Phoenix",
+          "row": 2,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            481,
+            3840,
+            831
+          ],
+          "icon_center_px": [
+            3456,
+            631
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            3330,
+            505,
+            3582,
+            757
+          ],
+          "label": "Phoenix",
+          "group": "Primary bubble ship forms"
+        },
+        {
+          "index": 11,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_11",
+          "name": "Base Ship",
+          "row": 3,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            831,
+            768,
+            1180
+          ],
+          "icon_center_px": [
+            384,
+            981
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            258,
+            855,
+            510,
+            1107
+          ],
+          "label": "Base Ship",
+          "group": "Ship transformation concepts"
+        },
+        {
+          "index": 12,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_12",
+          "name": "Fighter Alt",
+          "row": 3,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            831,
+            1536,
+            1180
+          ],
+          "icon_center_px": [
+            1152,
+            981
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            1026,
+            855,
+            1278,
+            1107
+          ],
+          "label": "Fighter Alt",
+          "group": "Ship transformation concepts"
+        },
+        {
+          "index": 13,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_13",
+          "name": "Interceptor Alt",
+          "row": 3,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            831,
+            2304,
+            1180
+          ],
+          "icon_center_px": [
+            1920,
+            981
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            1794,
+            855,
+            2046,
+            1107
+          ],
+          "label": "Interceptor Alt",
+          "group": "Ship transformation concepts"
+        },
+        {
+          "index": 14,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_14",
+          "name": "Bomber",
+          "row": 3,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            831,
+            3072,
+            1180
+          ],
+          "icon_center_px": [
+            2688,
+            981
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            2562,
+            855,
+            2814,
+            1107
+          ],
+          "label": "Bomber",
+          "group": "Ship transformation concepts"
+        },
+        {
+          "index": 15,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_15",
+          "name": "Dreadnought",
+          "row": 3,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            831,
+            3840,
+            1180
+          ],
+          "icon_center_px": [
+            3456,
+            981
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            3330,
+            855,
+            3582,
+            1107
+          ],
+          "label": "Dreadnought",
+          "group": "Ship transformation concepts"
+        },
+        {
+          "index": 16,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_16",
+          "name": "Shuttle",
+          "row": 4,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            1180,
+            768,
+            1530
+          ],
+          "icon_center_px": [
+            384,
+            1330
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            258,
+            1204,
+            510,
+            1456
+          ],
+          "label": "Shuttle",
+          "group": "Ship transformation concepts"
+        },
+        {
+          "index": 17,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_17",
+          "name": "Stealth Alt",
+          "row": 4,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            1180,
+            1536,
+            1530
+          ],
+          "icon_center_px": [
+            1152,
+            1330
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            1026,
+            1204,
+            1278,
+            1456
+          ],
+          "label": "Stealth Alt",
+          "group": "Ship transformation concepts"
+        },
+        {
+          "index": 18,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_18",
+          "name": "Dragon",
+          "row": 4,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            1180,
+            2304,
+            1530
+          ],
+          "icon_center_px": [
+            1920,
+            1330
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            1794,
+            1204,
+            2046,
+            1456
+          ],
+          "label": "Dragon",
+          "group": "Ship transformation concepts"
+        },
+        {
+          "index": 19,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_19",
+          "name": "Phoenix Alt",
+          "row": 4,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            1180,
+            3072,
+            1530
+          ],
+          "icon_center_px": [
+            2688,
+            1330
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            2562,
+            1204,
+            2814,
+            1456
+          ],
+          "label": "Phoenix Alt",
+          "group": "Ship transformation concepts"
+        },
+        {
+          "index": 20,
+          "asset_id": "06_QAZ_BUBBLE_SHIP_TRANSFORMATIONS_20_20",
+          "name": "QAZ Core",
+          "row": 4,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            1180,
+            3840,
+            1530
+          ],
+          "icon_center_px": [
+            3456,
+            1330
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            3330,
+            1204,
+            3582,
+            1456
+          ],
+          "label": "QAZ Core",
+          "group": "Ship transformation concepts"
+        }
+      ],
+      "sha256": "1f629daefaca46a5fb7e40c2a8f4304b151900c984f1a682b693d3363379f0e8"
+    },
+    {
+      "file": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20.png",
+      "title": "QAZ GEMS ARCADE \u2022 LASER / IMPACT / DEFENSE FX",
+      "width": 3840,
+      "height": 1600,
+      "aspect_ratio": "2.4:1 ultra-wide",
+      "icon_count": 20,
+      "grid": {
+        "columns": 5,
+        "rows": 4
+      },
+      "entries": [
+        {
+          "index": 1,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_01",
+          "name": "Laser Beam",
+          "row": 1,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            132,
+            768,
+            481
+          ],
+          "icon_center_px": [
+            384,
+            282
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            258,
+            156,
+            510,
+            408
+          ],
+          "label": "Laser Beam",
+          "group": "Primary QAZ combat effects"
+        },
+        {
+          "index": 2,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_02",
+          "name": "Blast",
+          "row": 1,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            132,
+            1536,
+            481
+          ],
+          "icon_center_px": [
+            1152,
+            282
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            1026,
+            156,
+            1278,
+            408
+          ],
+          "label": "Blast",
+          "group": "Primary QAZ combat effects"
+        },
+        {
+          "index": 3,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_03",
+          "name": "Explosion",
+          "row": 1,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            132,
+            2304,
+            481
+          ],
+          "icon_center_px": [
+            1920,
+            282
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            1794,
+            156,
+            2046,
+            408
+          ],
+          "label": "Explosion",
+          "group": "Primary QAZ combat effects"
+        },
+        {
+          "index": 4,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_04",
+          "name": "Impact",
+          "row": 1,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            132,
+            3072,
+            481
+          ],
+          "icon_center_px": [
+            2688,
+            282
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            2562,
+            156,
+            2814,
+            408
+          ],
+          "label": "Impact",
+          "group": "Primary QAZ combat effects"
+        },
+        {
+          "index": 5,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_05",
+          "name": "Shield",
+          "row": 1,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            132,
+            3840,
+            481
+          ],
+          "icon_center_px": [
+            3456,
+            282
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            3330,
+            156,
+            3582,
+            408
+          ],
+          "label": "Shield",
+          "group": "Primary QAZ combat effects"
+        },
+        {
+          "index": 6,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_06",
+          "name": "Missile",
+          "row": 2,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            481,
+            768,
+            831
+          ],
+          "icon_center_px": [
+            384,
+            631
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            258,
+            505,
+            510,
+            757
+          ],
+          "label": "Missile",
+          "group": "Primary QAZ combat effects"
+        },
+        {
+          "index": 7,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_07",
+          "name": "EMP",
+          "row": 2,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            481,
+            1536,
+            831
+          ],
+          "icon_center_px": [
+            1152,
+            631
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            1026,
+            505,
+            1278,
+            757
+          ],
+          "label": "EMP",
+          "group": "Primary QAZ combat effects"
+        },
+        {
+          "index": 8,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_08",
+          "name": "Spark",
+          "row": 2,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            481,
+            2304,
+            831
+          ],
+          "icon_center_px": [
+            1920,
+            631
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            1794,
+            505,
+            2046,
+            757
+          ],
+          "label": "Spark",
+          "group": "Primary QAZ combat effects"
+        },
+        {
+          "index": 9,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_09",
+          "name": "Heal",
+          "row": 2,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            481,
+            3072,
+            831
+          ],
+          "icon_center_px": [
+            2688,
+            631
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            2562,
+            505,
+            2814,
+            757
+          ],
+          "label": "Heal",
+          "group": "Primary QAZ combat effects"
+        },
+        {
+          "index": 10,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_10",
+          "name": "Energy",
+          "row": 2,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            481,
+            3840,
+            831
+          ],
+          "icon_center_px": [
+            3456,
+            631
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            3330,
+            505,
+            3582,
+            757
+          ],
+          "label": "Energy",
+          "group": "Primary QAZ combat effects"
+        },
+        {
+          "index": 11,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_11",
+          "name": "Laser Blue",
+          "row": 3,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            831,
+            768,
+            1180
+          ],
+          "icon_center_px": [
+            384,
+            981
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            258,
+            855,
+            510,
+            1107
+          ],
+          "label": "Laser Blue",
+          "group": "Additional effect concepts"
+        },
+        {
+          "index": 12,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_12",
+          "name": "Laser Purple",
+          "row": 3,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            831,
+            1536,
+            1180
+          ],
+          "icon_center_px": [
+            1152,
+            981
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            1026,
+            855,
+            1278,
+            1107
+          ],
+          "label": "Laser Purple",
+          "group": "Additional effect concepts"
+        },
+        {
+          "index": 13,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_13",
+          "name": "Laser Green",
+          "row": 3,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            831,
+            2304,
+            1180
+          ],
+          "icon_center_px": [
+            1920,
+            981
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            1794,
+            855,
+            2046,
+            1107
+          ],
+          "label": "Laser Green",
+          "group": "Additional effect concepts"
+        },
+        {
+          "index": 14,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_14",
+          "name": "Laser Gold",
+          "row": 3,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            831,
+            3072,
+            1180
+          ],
+          "icon_center_px": [
+            2688,
+            981
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            2562,
+            855,
+            2814,
+            1107
+          ],
+          "label": "Laser Gold",
+          "group": "Additional effect concepts"
+        },
+        {
+          "index": 15,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_15",
+          "name": "Laser Red",
+          "row": 3,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            831,
+            3840,
+            1180
+          ],
+          "icon_center_px": [
+            3456,
+            981
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            3330,
+            855,
+            3582,
+            1107
+          ],
+          "label": "Laser Red",
+          "group": "Additional effect concepts"
+        },
+        {
+          "index": 16,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_16",
+          "name": "Impact Alt",
+          "row": 4,
+          "column": 1,
+          "cell_rect_px": [
+            0,
+            1180,
+            768,
+            1530
+          ],
+          "icon_center_px": [
+            384,
+            1330
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            258,
+            1204,
+            510,
+            1456
+          ],
+          "label": "Impact Alt",
+          "group": "Additional effect concepts"
+        },
+        {
+          "index": 17,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_17",
+          "name": "Explosion Alt",
+          "row": 4,
+          "column": 2,
+          "cell_rect_px": [
+            768,
+            1180,
+            1536,
+            1530
+          ],
+          "icon_center_px": [
+            1152,
+            1330
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            1026,
+            1204,
+            1278,
+            1456
+          ],
+          "label": "Explosion Alt",
+          "group": "Additional effect concepts"
+        },
+        {
+          "index": 18,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_18",
+          "name": "Shockwave",
+          "row": 4,
+          "column": 3,
+          "cell_rect_px": [
+            1536,
+            1180,
+            2304,
+            1530
+          ],
+          "icon_center_px": [
+            1920,
+            1330
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            1794,
+            1204,
+            2046,
+            1456
+          ],
+          "label": "Shockwave",
+          "group": "Additional effect concepts"
+        },
+        {
+          "index": 19,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_19",
+          "name": "Sparkle",
+          "row": 4,
+          "column": 4,
+          "cell_rect_px": [
+            2304,
+            1180,
+            3072,
+            1530
+          ],
+          "icon_center_px": [
+            2688,
+            1330
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            2562,
+            1204,
+            2814,
+            1456
+          ],
+          "label": "Sparkle",
+          "group": "Additional effect concepts"
+        },
+        {
+          "index": 20,
+          "asset_id": "07_QAZ_LASER_BLAST_IMPACT_EFFECTS_20_20",
+          "name": "Energy Field",
+          "row": 4,
+          "column": 5,
+          "cell_rect_px": [
+            3072,
+            1180,
+            3840,
+            1530
+          ],
+          "icon_center_px": [
+            3456,
+            1330
+          ],
+          "icon_max_diameter_px": 240,
+          "crop_rect_px": [
+            3330,
+            1204,
+            3582,
+            1456
+          ],
+          "label": "Energy Field",
+          "group": "Additional effect concepts"
+        }
+      ],
+      "sha256": "f083b100214c21b824f896fc86d88ad715c07a481f713aa6c7a189990f69a954"
+    }
+  ],
+  "asset_policy": {
+    "stable_identity": "Use asset_id as a stable visual asset key; map app behavior separately by application_id/action_id per target platform.",
+    "target_platforms": [
+      "android",
+      "windows",
+      "linux",
+      "chromeos",
+      "web"
+    ],
+    "red_rim": "The red circular outline is a crop boundary guide, not a required production border. Preserve for atlas recognition; remove from runtime art unless explicitly selected as part of the style.",
+    "label": "The label is printed below the crop area. Never include it in the individual icon bitmap.",
+    "apk_badges": "Do not attach APK/package/install-file badges to the upper edge of any application bubble. File-type and package status belong in separate metadata or file-manager UI.",
+    "animation": "Every PNG is a static reference. Build animation as explicit separate frames or native state transitions; do not animate the entire atlas.",
+    "recommended_production_asset_sizes": [
+      "512x512",
+      "1024x1024"
+    ],
+    "source_quality": "3840x1600 describes atlas canvas resolution. Some icon art is upscaled from source references; not every icon is native 4K. Regenerate priority production sprites independently from source art at 512 or 1024 square."
+  }
+}
