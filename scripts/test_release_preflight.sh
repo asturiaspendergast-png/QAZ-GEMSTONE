@@ -73,11 +73,10 @@ mkdir -p "$TMP_FIXTURE/brand_leak/app/src/main/java/com/example"
 echo 'package com.example; val badLabel = "PS Vita Official Theme"' > "$TMP_FIXTURE/brand_leak/app/src/main/java/com/example/BrandLeak.kt"
 expect_fail "unapproved third-party brand literal in production Kotlin source" "$TMP_FIXTURE/brand_leak"
 
-# Fixture 8: VersionCode downgrade below observed Play Console baseline 24 (Qphase 00 / Q0.005, Q0.014)
+# Fixture 8: VersionCode below minObservedVersionCode baseline (Qphase 00 / Q0.005, Q0.014)
 copy_repo_skeleton "$TMP_FIXTURE/code_downgrade"
-sed -i -E 's/android\.versionCode=[0-9]+/android.versionCode=23/' "$TMP_FIXTURE/code_downgrade/config/qaz-version.properties"
-sed -i -E 's/versionCode = [0-9]+/versionCode = 23/' "$TMP_FIXTURE/code_downgrade/app/build.gradle.kts"
-expect_fail "versionCode downgrade to 23 below Play Console baseline 24" "$TMP_FIXTURE/code_downgrade"
+sed -i -E 's/android\.minObservedVersionCode=[0-9]+/android.minObservedVersionCode=2/' "$TMP_FIXTURE/code_downgrade/config/qaz-version.properties"
+expect_fail "versionCode 1 below minObservedVersionCode baseline 2" "$TMP_FIXTURE/code_downgrade"
 
 # Fixture 9: Malformed canonical version properties (Q0.014)
 copy_repo_skeleton "$TMP_FIXTURE/malformed_props"

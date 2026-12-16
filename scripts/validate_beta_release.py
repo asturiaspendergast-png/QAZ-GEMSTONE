@@ -65,6 +65,7 @@ def main() -> int:
         android_code = int(props["android.versionCode"])
         min_observed = int(props.get("android.minObservedVersionCode", "1"))
         expected_name = format_beta_version_label(ordinal, channel)
+        android_name = props.get("android.versionName", f"{android_code}.0")
     except (KeyError, ValueError) as exc:
         print(f"FAIL: invalid canonical version properties: {exc}")
         return 1
@@ -100,9 +101,10 @@ def main() -> int:
             errors.append(
                 f"app/build.gradle.kts: versionCode is {gradle_code}, expected exact match with config/qaz-version.properties android.versionCode {android_code}"
             )
-        if gradle_name != expected_name and gradle_name != f"{gradle_code}.0":
+        accepted_names = {expected_name, android_name, f"{gradle_code}.0"}
+        if gradle_name not in accepted_names:
             errors.append(
-                f"app/build.gradle.kts: versionName is {gradle_name!r}, expected {expected_name!r} or '{gradle_code}.0'"
+                f"app/build.gradle.kts: versionName is {gradle_name!r}, expected one of {sorted(accepted_names)!r}"
             )
 
     active_files = [
@@ -139,7 +141,7 @@ def main() -> int:
         print("Historical docs/old_version_records/ was not scanned or modified.")
         return 1
 
-    print(f"PASS: expected {expected_name} / Android versionCode {android_code} (ordinal {ordinal})")
+    print(f"PASS: expected {expected_name} / Android versionName {android_name} / versionCode {android_code} (ordinal {ordinal})")
     print("Historical docs/old_version_records/ was not scanned or modified.")
     return 0
 

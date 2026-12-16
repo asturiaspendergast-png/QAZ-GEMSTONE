@@ -213,7 +213,7 @@ object QazMultiPlatformReleaseGateCoordinator {
     /**
      * Q18.001–Q18.006, Q18.014: Generates a distinct release manifest record per platform from the
      * single canonical release ordinal (`100` -> `Beta_Version 1.0`) while keeping monotonic
-     * Android `versionCode = 24` separate and never promoting `EXPERIMENTAL` or `NOT_BUILT` targets
+     * Android `versionCode = 1` separate and never promoting `EXPERIMENTAL` or `NOT_BUILT` targets
      * to `SUPPORTED` without full install/update/feature/recovery evidence.
      */
     fun generatePerPlatformReleaseManifests(

@@ -32,26 +32,26 @@ data class QazVersionGateAuditReport(
 /**
  * QE.0081–QE.0090 [versioning]: Version Truth & Monotonic Progression Gates Engine.
  *
- * Cross-checks single-source Play Console monotonic version truth (`versionCode >= 24`,
- * `versionName = "24.0"`, `Beta_Version 1.0`, `releaseOrdinal = 100`), rejects any
+ * Cross-checks single-source monotonic version truth (`versionCode >= 1`,
+ * `versionName = "1.00"`, `Beta_Version 1.0`, `releaseOrdinal = 100`), rejects any
  * simulated `versionCode` downgrade, validates integer Beta ordinal formatting math,
  * and exports a signed progression audit to `L3/reports/qe_version_gate_audit.json`.
  */
 object QazVersionProgressionGateEngine {
 
-    const val PLAY_CONSOLE_MONOTONIC_FLOOR: Int = 24
+    const val MONOTONIC_VERSION_FLOOR: Int = 1
 
     fun evaluateCandidateVersionCode(
         candidateCode: Int,
         currentCode: Int = BuildConfig.VERSION_CODE,
     ): QazVersionProgressionDecision {
-        val floor = maxOf(currentCode, PLAY_CONSOLE_MONOTONIC_FLOOR)
+        val floor = maxOf(currentCode, MONOTONIC_VERSION_FLOOR)
         return when {
-            candidateCode < PLAY_CONSOLE_MONOTONIC_FLOOR -> QazVersionProgressionDecision(
+            candidateCode < MONOTONIC_VERSION_FLOOR -> QazVersionProgressionDecision(
                 currentVersionCode = currentCode,
                 candidateVersionCode = candidateCode,
                 allowed = false,
-                reason = "Rejected: candidate vc$candidateCode is below Play Console monotonic floor ($PLAY_CONSOLE_MONOTONIC_FLOOR).",
+                reason = "Rejected: candidate vc$candidateCode is below monotonic floor ($MONOTONIC_VERSION_FLOOR).",
             )
             candidateCode < currentCode -> QazVersionProgressionDecision(
                 currentVersionCode = currentCode,
@@ -80,8 +80,8 @@ object QazVersionProgressionGateEngine {
     ): QazVersionGateAuditReport {
         val startNs = System.nanoTime()
         val truth = BetaVersionAuditLogger.verifyVersionTruthIntegrity()
-        val floorOk = BuildConfig.VERSION_CODE >= PLAY_CONSOLE_MONOTONIC_FLOOR
-        val downgradeBlocked = !evaluateCandidateVersionCode(PLAY_CONSOLE_MONOTONIC_FLOOR - 1).allowed
+        val floorOk = BuildConfig.VERSION_CODE >= MONOTONIC_VERSION_FLOOR
+        val downgradeBlocked = !evaluateCandidateVersionCode(MONOTONIC_VERSION_FLOOR - 1).allowed
         val ordinalMathOk =
             QazContractVersionPolicy.formatBetaLabelPure(100) == "Beta_Version 1.0" &&
                 QazContractVersionPolicy.formatBetaLabelPure(101) == "Beta_Version 1.01" &&
@@ -100,7 +100,7 @@ object QazVersionProgressionGateEngine {
                 .put("applicationId", BuildConfig.APPLICATION_ID)
                 .put("versionName", BuildConfig.VERSION_NAME)
                 .put("versionCode", BuildConfig.VERSION_CODE)
-                .put("playConsoleFloor", PLAY_CONSOLE_MONOTONIC_FLOOR)
+                .put("monotonicFloor", MONOTONIC_VERSION_FLOOR)
                 .put("versionTruthPassed", truth.passed)
                 .put("monotonicFloorVerified", floorOk)
                 .put("downgradeRejected", downgradeBlocked)
@@ -132,7 +132,7 @@ object QazVersionProgressionGateEngine {
     fun formatCliReport(report: QazVersionGateAuditReport): String = buildString {
         appendLine("=== Q EVOLUTION ERA 1 (QE.0081–QE.0090) — VERSION TRUTH & MONOTONIC GATES ===")
         appendLine("Identity : ${report.currentVersionLabel}")
-        appendLine("Checks   : Truth=${report.versionTruthPassed} · Floor(>=24)=${report.monotonicFloorVerified} · DowngradeBlocked=${report.downgradeRejected} · OrdinalMath=${report.ordinalFormattingVerified}")
+        appendLine("Checks   : Truth=${report.versionTruthPassed} · Floor(>=$MONOTONIC_VERSION_FLOOR)=${report.monotonicFloorVerified} · DowngradeBlocked=${report.downgradeRejected} · OrdinalMath=${report.ordinalFormattingVerified}")
         report.exportedAuditFile?.let { appendLine("Export   : L3/reports/${it.name}") }
         appendLine("Status   : ${if (report.allPassed) "PASS (MONOTONIC TRUTH LOCKED)" else "FAIL"} (${report.durationMicros}us)")
         append("Usage    : qaz-qe-version [verify | simulate <versionCode> | export]")

@@ -5,7 +5,7 @@ import java.util.Properties
 plugins {
   alias(libs.plugins.android.application)
   alias(libs.plugins.kotlin.compose)
-  // alias(libs.plugins.google.devtools.ksp)
+  alias(libs.plugins.google.devtools.ksp)
   alias(libs.plugins.secrets)
   alias(libs.plugins.google.services)
 }
@@ -33,11 +33,11 @@ android {
     applicationId = "com.aistudio.qazgemstone.kxmpzq"
     minSdk = 26
     targetSdk = 36
-    versionCode = 26
-    versionName = "26.0"
+    versionCode = 1
+    versionName = "1.00"
     val declaredVersionCode = versionCode ?: 0
-    check(declaredVersionCode >= canonicalMinObservedVersionCode && declaredVersionCode > 23) {
-      "Play Console Version Downgrade Blocked: versionCode ($declaredVersionCode) must be > 23 and >= $canonicalMinObservedVersionCode"
+    check(declaredVersionCode >= canonicalMinObservedVersionCode && declaredVersionCode >= 1) {
+      "Version Baseline Blocked: versionCode ($declaredVersionCode) must be >= $canonicalMinObservedVersionCode (clean reset baseline 1)"
     }
 
     buildConfigField("String", "BETA_CHANNEL", "\"$canonicalBetaChannel\"")
@@ -123,8 +123,8 @@ android {
     }
   }
   lint {
-    checkReleaseBuilds = false
-    abortOnError = false
+    checkReleaseBuilds = true
+    abortOnError = true
   }
   dependenciesInfo {
     includeInApk = false
@@ -206,6 +206,6 @@ dependencies {
   androidTestImplementation(libs.androidx.runner)
   debugImplementation(libs.androidx.compose.ui.test.manifest)
   debugImplementation(libs.androidx.compose.ui.tooling)
-  // "ksp"(libs.androidx.room.compiler)
+  ksp(libs.androidx.room.compiler)
   // "ksp"(libs.moshi.kotlin.codegen)
 }

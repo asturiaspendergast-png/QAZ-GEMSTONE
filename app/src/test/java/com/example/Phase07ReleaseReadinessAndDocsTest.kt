@@ -179,12 +179,12 @@ class Phase07ReleaseReadinessAndDocsTest {
         val ctx = appContext()
         val root = repoRoot()
 
-        // Play Console Monotonic Baseline (Beta_Version 1.0 / canonical 24 / versionName 24.0)
+        // Clean Baseline (Beta_Version 1.0 / canonical versionCode 1 / versionName 1.00)
         assertEquals("com.aistudio.qazgemstone.kxmpzq", BuildConfig.APPLICATION_ID)
         assertEquals("Beta_Version 1.0", BuildConfig.CANONICAL_VERSION_NAME)
-        assertEquals(24, BuildConfig.CANONICAL_VERSION_CODE)
-        assertEquals(24, BuildConfig.VERSION_CODE)
-        assertEquals("24.0", BuildConfig.VERSION_NAME)
+        assertEquals(1, BuildConfig.CANONICAL_VERSION_CODE)
+        assertEquals(1, BuildConfig.VERSION_CODE)
+        assertEquals("1.00", BuildConfig.VERSION_NAME)
         assertEquals(2, QazDatabase.SCHEMA_VERSION)
 
         val releaseManifest = QazPrivacyAndReleaseCatalog.buildReleaseReadinessManifest()

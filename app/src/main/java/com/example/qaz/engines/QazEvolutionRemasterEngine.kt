@@ -60,7 +60,7 @@ data class QazEvolutionRemasterReport(
  * Evolutionary Steps QE.0001–QE.1000:
  *  - QE.00.01: Visual, Layout & Accessibility Remaster (WCAG 2.1 @ 2.0x + Studio Hub consolidation)
  *  - QE.00.02: Codebase Refactoring & Zero-Warning Gate (Era CLI router + Android-free contracts)
- *  - QE.00.03: Version Truth & Policy/Release Parity (v24.0/vc24 + 50/50 Qphases + zero-DCL)
+ *  - QE.00.03: Version Truth & Policy/Release Parity (v1.00/vc1 + 50/50 Qphases + zero-DCL)
  *  - QE.00.04: Performance & Memory Budget Baseline (4K Atlas LRU trim + thermal/idle governor)
  *  - QE.00.05: Regression & Migration Gate (`qaz-workspace-snapshot-v1` + checksummed evidence)
  */

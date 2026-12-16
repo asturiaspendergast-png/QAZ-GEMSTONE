@@ -1,13 +1,30 @@
-# QAZ GEMSTONE (`Beta_Version 1.0` / `versionCode = 24`)
+# QAZ GEMSTONE (`Beta_Version 1.0` / `versionName = 1.00` / `versionCode = 1`)
 
 **Standalone Rootless Android Cyberdeck Workspace, Terminal Shell & Offline-First Local AI Platform**
 
 - **Application ID (Immutable):** `com.aistudio.qazgemstone.kxmpzq`
 - **Android Namespace (Immutable):** `com.example`
-- **Current Active Beta Baseline (`/config/qaz-version.properties` & `app/build.gradle.kts`):** `Beta_Version 1.0` (`beta.releaseOrdinal = 100`, `versionCode = 24`, `versionName = "24.0"` — Play Console monotonic baseline `> 23`), `minSdk = 26`, `targetSdk = 36`, `compileSdk = 36 (minorApiLevel = 1)`
-- **Next Sequential Beta Promotion Target:** `Beta_Version 1.01` (`beta.releaseOrdinal = 101`, `versionCode = 25`) — integer ordinal progression (`100 -> 101 -> 102 ... 199 -> 200`), monotonic forward from Play Console baseline `24`.
+- **Current Active Baseline (`/config/qaz-version.properties` & `app/build.gradle.kts`):** `Beta_Version 1.0` (`beta.releaseOrdinal = 100`, clean reset `versionCode = 1`, `versionName = "1.00"`, `android.minObservedVersionCode = 1`), `minSdk = 26`, `targetSdk = 36`, `compileSdk = 36 (minorApiLevel = 1)`
+- **Next Sequential Beta Promotion Target:** `Beta_Version 1.01` (`beta.releaseOrdinal = 101`, `versionCode = 2`) — integer ordinal progression (`100 -> 101 -> 102 ... 199 -> 200`), monotonic forward from the clean baseline `1`.
 - **Target Device:** Samsung Galaxy A53 5G (ARM64-first; physical hardware gates remain `NOT TESTED` until executed on device)
 - **Standalone Rule:** Zero Termux or tmux bindings, dependencies, daemons, or fallbacks. Zero root / `su` / Magisk requirements.
+
+---
+
+## Restructured App Suite (`QAZ app restructured/`, v1.00)
+
+The `QAZ app restructured/` folder is the unified QAZ Store shell for the suite: one Python 3 stdlib host and vanilla web GUI plus terminal, wired in place to the real `qaz_academy`, `math_engine`, `split_repos/qaz-persona` and `vera_bishop` packages.
+
+- **Apps:** Rootless Sword (QAZ RPG), QAZ Academy, Math Generator, QAZ Terminal, QAZ AI, Vera Bishop AI, QAZ Calculator.
+- **Unified layouts:** the Android-style (bottom dock) and desktop (left rail) views are the same DOM, registry and window shell; CSS only moves the rail. `Auto`, `Desktop` and `Mobile` modes are switchable in the header.
+- **Personas:** real `QazSession` and Vera Bishop front router / identity / tick loop, with separate `qaz-persona` and `vera-bishop` memory scopes under the local state directory.
+- **Run it:**
+  ```bash
+  python3 "QAZ app restructured/run.py"                 # local host on 127.0.0.1:8787
+  python3 "QAZ app restructured/run.py" terminal help   # terminal commands without the GUI
+  python3 -m unittest discover -s "QAZ app restructured/tests" -t "QAZ app restructured"
+  ```
+- See [`QAZ app restructured/README.md`](./QAZ%20app%20restructured/README.md) for the command table, API and limits.
 
 ---
 
@@ -26,7 +43,7 @@ Core QAZ GEMSTONE features—including desktop shell & folder orbs, rootless 4-t
 ## Android Studio & Local Build Setup
 
 1. Open the repository root in Android Studio using **JDK 17** (`Gradle JDK`).
-2. Allow Gradle sync using `gradle/libs.versions.toml` (AGP `9.1.1`, Kotlin `2.4.21`, KSP `2.3.5`, Compose BOM `2024.09.00`, Room `2.7.0`).
+2. Allow Gradle sync using `gradle/libs.versions.toml` (AGP `9.1.1`, Kotlin `2.4.21`, KSP `2.3.5`, Compose BOM `2024.09.00`, Room `2.7.0`). Room uses KSP (`ksp(libs.androidx.room.compiler)`) and Android lint is a blocking gate (`abortOnError = true`, `checkReleaseBuilds = true`).
 3. Verify release gates, run builds, and package the handoff bundle locally:
 
 ### Linux / macOS
@@ -47,6 +64,8 @@ bash scripts/create_handoff_bundle.sh
 ```
 
 *(Native C++ targets in `app/src/main/cpp/CMakeLists.txt` activate automatically when Android NDK and CMake are installed under `$ANDROID_SDK_ROOT`; pass `-Pandroid.injected.cmake.args="-DQAZ_ENABLE_LLAMA_JNI=ON -DQAZ_LLAMA_CPP_DIR=<pinned-checkout>"` to compile `libqazllama.so`.)*
+
+**Clean-reset caveat:** `versionCode = 1` is valid for fresh installs, sideloads and a new Play Console listing. A Play Console app that already published a higher code (for example `23` or `24`) rejects `versionCode = 1`; that listing must publish a code above every code already released.
 
 ---
 

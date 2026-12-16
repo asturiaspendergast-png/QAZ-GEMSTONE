@@ -2,7 +2,7 @@
 
 > **Authored in QAZ Doctrine:** Evidence-first, offline-first, rootless, modular, direct, and platform-honest. A file on disk is never proof of completion; every Qphase closes only with wired code, passing tests, and zero silent failure paths.
 >
-> **Canonical Baseline (Play Console Monotonic Truth):** `Beta_Version 1.0` · `versionName = "24.0"` · `versionCode = 24` (`> 23`) · `beta.releaseOrdinal = 100` · `applicationId = "com.aistudio.qazgemstone.kxmpzq"` · `namespace = "com.example"`
+> **Canonical Baseline (Clean Reset Truth):** `Beta_Version 1.0` · `versionName = "1.00"` · `versionCode = 1` · `android.minObservedVersionCode = 1` · `beta.releaseOrdinal = 100` · `applicationId = "com.aistudio.qazgemstone.kxmpzq"` · `namespace = "com.example"`
 >
 > **Architecture Rule:** Always start a cycle at **`00`** (unfinished work closure, error fixes, hardening, version truth, remaster/upgrade gate) before adding new features (`01+`), and always finish with **`50`** (the next-era evolutionary masterplan).
 
@@ -12,9 +12,9 @@
 
 - [x] **Qphase 00.1 — Fix Residual Live Gameplay Wiring Errors:** Resolve named-argument compile defects (`eventTag` -> `eventKind`) in `QazHiddenGemsLiveOverlay.kt` so all Hidden GEMS actions (`fire_pulse`, `aegis_shield`, `starlight_nova`, `alien_strike`, `victory`) drive live 4K Atlas mood & FX state cleanly.
 - [x] **Qphase 00.2 — Fix Compact-Viewport Settings Clipping Defect:** Split the Nebula Glass Studio & Optical Boot CTA out of the oversized `settings_layout_and_boot_card` item in `ShortcutsAndSettingsScreens.kt` into its own compact `settings_theme_studio_and_boot_card` so compact phones and automated Compose tests never clip interactive controls.
-- [x] **Qphase 00.3 — Reset Inflated Version Baseline & Verify Parity:** Reset inflated legacy version (`24.0 / vc24`) to clean canonical baseline `versionName = "1.0"` / `versionCode = 1` (`Beta_Version 1.0`, `beta.releaseOrdinal = 100`, `android.minObservedVersionCode = 1`) across `config/qaz-version.properties`, `app/build.gradle.kts`, `QazPlatformNeutralContracts.kt`, `BetaVersionAuditLogger.kt`, `scripts/validate_beta_release.py`, `scripts/test_release_preflight.sh`, active release docs, and test suites while leaving `docs/old_version_records/` untouched.
+- [x] **Qphase 00.3 — Reset Inflated Version Baseline & Verify Parity:** Reset inflated legacy version (`24.0 / vc24`) to clean canonical baseline `versionName = "1.00"` / `versionCode = 1` (`Beta_Version 1.0`, `beta.releaseOrdinal = 100`, `android.minObservedVersionCode = 1`) across `config/qaz-version.properties`, `app/build.gradle.kts`, `QazPlatformNeutralContracts.kt`, `QazVersionProgressionGateEngine.kt`, `scripts/validate_beta_release.py`, `scripts/test_release_preflight.sh`, active release docs (`README.md`, `docs/RELEASE_MANIFEST.md`, `docs/BUILD_AND_CI_GUIDE.md`, `docs/MASTER_PLAN.md`, `docs/MIGRATION_GUIDE.md`, `docs/CHANGELOG.md`, `docs/current_beta/01_QAZ_BETA_VERSION_POLICY.md`) and test suites while leaving `docs/old_version_records/` untouched. Also restored Room/KSP generation, blocking lint and removed the 12 stray root APK-part ZIPs.
 - [x] **Qphase 00.4 — Harden Version Truth Self-Diagnostic Gate:** Add `BetaVersionAuditLogger.verifyVersionTruthIntegrity()` to cross-check `BuildConfig`, canonical Beta label math, monotonic floor (`>= 1`), and release readiness manifest alignment with zero silent fallback.
-- [x] **Qphase 00.5 — Verify Full Preflight, Policy & Regression Baseline:** Confirm `scripts/release_preflight.sh`, all 10 fixtures in `scripts/test_release_preflight.sh`, `scripts/check_branding_assets.py`, full `:app:testDebugUnitTest`, and `compile_applet` pass with 0 errors.
+- [ ] **Qphase 00.5 — Verify Full Preflight, Policy & Regression Baseline:** `scripts/release_preflight.sh`, all 10 fixtures in `scripts/test_release_preflight.sh` and `scripts/check_branding_assets.py` pass (2026-12-16). Full `:app:testDebugUnitTest`, `:app:lintDebug` and `:app:assembleDebug` remain to be re-run on a host with JDK 17 + Android SDK 36 (not available in the 2026-12-16 environment).
 
 ---
 

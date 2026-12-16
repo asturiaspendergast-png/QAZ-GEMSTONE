@@ -16,7 +16,7 @@ import org.qaz.gemstone.terminal.NativePty
  * Q-Phase Q5: Android Foundation & Multi-Device Compatibility (`Q5.001`–`Q5.015`).
  *
  * Moves beyond single-device assumptions while keeping Android (`:app`) as the primary
- * production target (`versionCode = 24`, `Beta_Version 1.0`).
+ * production target (`versionCode = 1`, `versionName = "1.00"`, `Beta_Version 1.0`).
  *
  * Responsibilities:
  * - Reference & regression device matrix (`Q5.001`–`Q5.006`, `Q5.015`) with explicit test status

@@ -59,15 +59,15 @@ class Qphase00To05VersionResetAndPythonModulesTest {
 
     @Test
     fun qphase00VersionResetAndHardenedTruthCheckPass() {
-        assertEquals(24, BuildConfig.VERSION_CODE)
-        assertEquals("24.0", BuildConfig.VERSION_NAME)
+        assertEquals(1, BuildConfig.VERSION_CODE)
+        assertEquals("1.00", BuildConfig.VERSION_NAME)
         assertEquals("Beta_Version 1.0", BuildConfig.CANONICAL_VERSION_NAME)
         assertEquals(100, BuildConfig.BETA_RELEASE_ORDINAL)
 
         val check = BetaVersionAuditLogger.verifyVersionTruthIntegrity()
         assertTrue("Version truth check must pass: ${check.summary}", check.passed)
-        assertEquals(24, check.versionCode)
-        assertEquals("24.0", check.versionName)
+        assertEquals(1, check.versionCode)
+        assertEquals("1.00", check.versionName)
         assertEquals("Beta_Version 1.0", check.canonicalBetaLabel)
 
         // Monotonic floor strictly advances beyond current versionCode

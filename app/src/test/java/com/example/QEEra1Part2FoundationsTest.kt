@@ -112,13 +112,13 @@ class QEEra1Part2FoundationsTest {
 
     @Test
     fun qe0081To0090_versionProgressionGate_blocksDowngradeAndVerifiesPlayConsoleFloor() {
-        val downgrade = QazVersionProgressionGateEngine.evaluateCandidateVersionCode(23)
+        val downgrade = QazVersionProgressionGateEngine.evaluateCandidateVersionCode(0)
         assertFalse(downgrade.allowed)
 
-        val parity = QazVersionProgressionGateEngine.evaluateCandidateVersionCode(24)
+        val parity = QazVersionProgressionGateEngine.evaluateCandidateVersionCode(1)
         assertTrue(parity.allowed)
 
-        val next = QazVersionProgressionGateEngine.evaluateCandidateVersionCode(25)
+        val next = QazVersionProgressionGateEngine.evaluateCandidateVersionCode(2)
         assertTrue(next.allowed)
 
         val audit = QazVersionProgressionGateEngine.runProgressionGateAudit(context, exportReport = true)
@@ -169,7 +169,7 @@ class QEEra1Part2FoundationsTest {
         assertTrue(eval("qaz-qe-jobs drill").output.contains("PASS (ZERO RUNAWAY COROUTINES)"))
         assertTrue(eval("qaz-qe-contracts verify").output.contains("PASS (BOUNDARY LOCKED)"))
         assertTrue(eval("qaz-qe-version verify").output.contains("PASS (MONOTONIC TRUTH LOCKED)"))
-        assertTrue(eval("qaz-qe-version simulate 23").output.contains("allowed=false"))
+        assertTrue(eval("qaz-qe-version simulate 0").output.contains("allowed=false"))
         assertTrue(eval("qaz-qe-policy audit").output.contains("7/7 invariants PASSED"))
         assertTrue(eval("qaz-qe-policy check-host https://example.org").output.contains("allowed=false"))
 

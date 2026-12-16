@@ -88,10 +88,10 @@ class Phase09Beta1VersionAndFeaturesTest {
         assertEquals(22, BetaVersionAuditLogger.nextMonotonicVersionCode(21))
 
         assertEquals("com.aistudio.qazgemstone.kxmpzq", BuildConfig.APPLICATION_ID)
-        assertEquals(24, BuildConfig.VERSION_CODE)
-        assertEquals("24.0", BuildConfig.VERSION_NAME)
+        assertEquals(1, BuildConfig.VERSION_CODE)
+        assertEquals("1.00", BuildConfig.VERSION_NAME)
         assertEquals("Beta_Version 1.0", BuildConfig.CANONICAL_VERSION_NAME)
-        assertEquals(24, BuildConfig.CANONICAL_VERSION_CODE)
+        assertEquals(1, BuildConfig.CANONICAL_VERSION_CODE)
         assertEquals(100, BuildConfig.BETA_RELEASE_ORDINAL)
 
         // Historical docs/old_version_records/ must remain intact and never be rewritten to Beta_Version 1.0

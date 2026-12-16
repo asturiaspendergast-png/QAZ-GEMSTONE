@@ -11,7 +11,7 @@ package com.example.qaz.contracts
 object QazContractVersionPolicy {
     const val CONTRACT_API_VERSION: String = "1.0.0"
     const val MIN_RELEASE_ORDINAL: Int = 100
-    const val MIN_OBSERVED_ANDROID_VERSION_CODE: Int = 24
+    const val MIN_OBSERVED_ANDROID_VERSION_CODE: Int = 1
 
     fun isCompatibleMajor(version: String): Boolean =
         version.trim().substringBefore('.') == CONTRACT_API_VERSION.substringBefore('.')
